@@ -35,7 +35,7 @@ cd otservbr-global
 ## 3. Checkout nightly branch (optional)
 
 ```
-git checkout develop
+git checkout main
 ```
 
 ## 4. Folder structure
